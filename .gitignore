@@ -1,0 +1,34 @@
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+.flutter-automation/
+
+# IDE
+.idea/
+.vscode/
+
+# Android
+.gradle/
+android/.gradle/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+linux_env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Local database
+backend/disaster_response.db
